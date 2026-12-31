@@ -43,7 +43,7 @@
   <a href="https://www.instagram.com/nathan_npa/">
     <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="mailto:seuemail@gmail.com">
+  <a href="mailto:devnathanpereira@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
