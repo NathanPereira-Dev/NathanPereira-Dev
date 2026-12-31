@@ -1,60 +1,52 @@
-## Olá, eu sou o Nathan Pereira 👋  
-### 🎓 Estudante de Ciência da Computação na UEPB
+## Olá, eu sou o Nathan Pereira 👋
+### 🎓 Estudante de Ciência da Computação na UEPB (campus de Patos)
+
+---
+
+## 💡 Sobre mim
+
+- 🎯 Foco em desenvolvimento de software
+- 🧠 Sempre estudando lógica e estruturas de dados
+- 💻 Interesse em backend e sistemas
+- 🎮 Também curto jogos, IA, banco de dados e redes
+- 🚀 Buscando evoluir todos os dias como desenvolvedor
+
+---
+
+## 🚀 Tecnologias que utilizo
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" title="C" width="40" height="40" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VSCode" title="VSCode" width="40" height="40" />&nbsp;
+</p>
 
 ---
 
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <a href="https://github.com/NathanPereira-Dev">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=NathanPereira-Dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NathanPereira-Dev&layout=compact&langs_count=8&theme=tokyonight"/>
-  </a>
-</div>
-
----
-
-## 🚀 Tecnologias que utilizo
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Nathan-Python" height="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Nathan-HTML" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Nathan-CSS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Nathan-C" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
-  <img align="center" alt="Nathan-VSCode" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-  <img align="center" alt="Nathan-Git" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  <img align="center" alt="Nathan-GitHub" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+  <img height="180" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="180" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
 </div>
 
 ---
 
 ## 🌎 Onde me encontrar
 
-<div>
-  <a href="https://www.instagram.com/nathan_npa/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+<p>
+  <a href="https://www.instagram.com/nathan_npa/">
+    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  
   <a href="mailto:seuemail@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/-Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  
-  <!-- Se quiser colocar Discord, substitua o link abaixo -->
-  <!-- 
-  <a href="https://discord.gg/seulink" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white">
-  </a>
-  -->
-</div>
-
----
-
-## 💡 Sobre mim
-
-- 🎯 Foco em desenvolvimento de software  
-- 🧠 Sempre estudando lógica e estruturas de dados  
-- 💻 Interesse em backend e sistemas  
-- 🚀 Buscando evoluir todos os dias como desenvolvedor  
+</p>
 
 ---
 
